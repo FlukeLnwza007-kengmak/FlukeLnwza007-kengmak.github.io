@@ -22,6 +22,6 @@
 
 ### 4. Integrity Checking in Linux
 
-ลิงก์ส่งงาน: [Integrity Checking](https://flukelnwza007-kengmak.github.io/Panupong/Integrity-Checking)
+ลิงก์ส่งงาน: [Integrity Checking](https://flukelnwza007-kengmak.github.io/Integrity-Checking)
 
 
