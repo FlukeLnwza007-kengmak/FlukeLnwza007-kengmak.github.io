@@ -24,16 +24,4 @@
 
 ลิงก์ส่งงาน: [Integrity Checking](https://flukelnwza007-kengmak.github.io/Use-case/IntegrityChecking)
 
-## ส่งงานกลุ่ม
 
-### 1. 5.3.5 Lab: Configure a Remote Access VPN , 5.3.6 Lab: Configure a VPN Connection iPad
-
-ลิงก์ส่งงาน: [Lab](ใส่ลิงก์ตรงนี้)
-
-### 2. Security Controls
-
-ลิงก์ส่งงาน: [CCTV](ใส่ลิงก์ตรงนี้) , [Antivirus](ใส่ลิงก์ตรงนี้)
-
-### 3. Let's Collab
-
-ลิงก์ส่งงาน: [Let's Collab](ใส่ลิงก์ตรงนี้)
