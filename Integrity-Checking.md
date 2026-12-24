@@ -1,3 +1,3 @@
 # Integrity Checking
 
-![Integrity Checking](imgs/integritypng)
+![Integrity Checking](imgs/Integrity.png)
