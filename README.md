@@ -1,28 +1,39 @@
 # Panupong Oatsawaphum
 
-> ส่งงาน
+## ส่งงาน
 
----
+### 1. GitHub Page
 
-## สารบัญงาน
+*หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHub Pages )*
 
-| ลำดับ | งาน | ลิงก์ |
-| :---: | :--- | :--- |
-| 1 | GitHub Page | [Profile](https://flukelnwza007-kengmak.github.io/Use-case/Profile) |
-| 2 | Int'l Computer Security Day | [Use Cases](https://flukelnwza007-kengmak.github.io/Use-case/UseCases) |
+ลิงก์ส่งงาน: [My Profile](https://flukelnwza007-kengmak.github.io/Use-case/Profile)
 
----
+### 2. Int'l Computer Security Day
 
-## งานที่ 1: GitHub Page
+*อธิบายคำนิยามและตัวอย่างการใช้งานของ Keyword ด้านความปลอดภัยที่เลือกจาก CompTIA จำนวน 1 คำ*
 
-สร้างหน้าโปรไฟล์ของตัวเองด้วยไฟล์ Markdown และใช้ GitHub Pages ในการ deploy เว็บไซต์
+ลิงก์ส่งงาน: [Use Cases](https://flukelnwza007-kengmak.github.io/Use-case/UseCases)
 
-**ลิงก์ส่งงาน:** [Profile](https://flukelnwza007-kengmak.github.io/Use-case/Profile)
+### 3. X'Mas & NY 2027 Card - Steganography
 
----
+*Steganography: การ์ดอวยพรคริสต์มาสและปีใหม่ 2027*
 
-## งานที่ 2: Int'l Computer Security Day
+ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](ใส่ลิงก์ตรงนี้)
 
-อธิบายคำศัพท์ที่เลือกจาก CompTIA 1 คำ โดยหัวข้อของฉันคือ **Use Cases**
+### 4. Integrity Checking in Linux
 
-**ลิงก์ส่งงาน:** [Use Cases](https://flukelnwza007-kengmak.github.io/Use-case/UseCases)
+ลิงก์ส่งงาน: [Integrity Checking](https://flukelnwza007-kengmak.github.io/Use-case/IntegrityChecking)
+
+## ส่งงานกลุ่ม
+
+### 1. 5.3.5 Lab: Configure a Remote Access VPN , 5.3.6 Lab: Configure a VPN Connection iPad
+
+ลิงก์ส่งงาน: [Lab](ใส่ลิงก์ตรงนี้)
+
+### 2. Security Controls
+
+ลิงก์ส่งงาน: [CCTV](ใส่ลิงก์ตรงนี้) , [Antivirus](ใส่ลิงก์ตรงนี้)
+
+### 3. Let's Collab
+
+ลิงก์ส่งงาน: [Let's Collab](ใส่ลิงก์ตรงนี้)
