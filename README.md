@@ -18,7 +18,7 @@
 
 *Steganography: การ์ดอวยพรคริสต์มาสและปีใหม่ 2027*
 
-ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](ใส่ลิงก์ตรงนี้)
+ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](https://flukelnwza007-kengmak.github.io/steg)
 
 ### 4. Integrity Checking in Linux
 
